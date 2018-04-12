@@ -3,18 +3,23 @@ Welcome to the _Scipion Workflow Repository_ Help Page. In this page we are goin
 
 ### On this page:
 
-* [Search Workflows](#search)
-
-* [Enabling or Disabling the Collection of Information](#enabling)
-* [Download Workflows](#download)
+* [Search and Download Workflows](#search)
 * [Upload Workflows](#upload)
+* [Delete Workflows](#delete)
 
 
 
 <a name="search"></a>
-## Search Workflows
+## Search and Download Workflows
 
 You may start the search GUI from Scipion (select **project** from the menu and then **search workflow**) or connect directly to the search URL at http://workflows.scipion.i2pc.es. By default you will see a list with all available workflows. If you choose a category only those workflows assigned to that category will be shown. At the top of the page you are offered two search option: search by workflow name or search by word in workflow description (or keyword section). 
 
+If you download one workflow a file will be saved in your computer. This file need to by imported in Scipion (select **project** from the menu and then **import workflow**)  
 
-You can enable or disable the collection of information at any time. If you wish to modify the default preference edit the file
+<a name="upload"></a>
+## Upload Workflows
+As in the previous case workflows may be uploaded from Scipion or manually connecting to  http://127.0.0.1:8000/workflow_add_manually/. If you want to use Scipion select the protocols (click on them while holding the CTRL-key) and then right click and choose **upload workflow** from the pop up menu. At this point a browser will be opened, fill the form (all fields are compulsory) and press the **create** button. Thanks for share your workflows ;-).
+
+<a name="delete"></a>
+## Delete Workflows
+It is possible to delete and uploaded workflow if the same browser used for uploaded is available. Just search for the workflow, go to the detail page and a Delete button should be avaialble.
