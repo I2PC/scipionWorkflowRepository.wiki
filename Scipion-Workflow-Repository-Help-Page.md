@@ -1,4 +1,4 @@
-Welcome to the _Scipion Workflow Repository_ Help Page. In this page we are going to show you how to use the _Workflow Repository_. The repository is a great place to share and store your workflows and search for workflows uploaded by other Scipion users. Scipion team stores here most of the workflows used for testing and courses, this workflows are good templates for starting news projects. 
+Welcome to the _Scipion Workflow Repository_ Help Page. In this page we are going to show you how to use the _Workflow Repository_. The repository is a great place to share and store your workflows and search for workflows uploaded by other Scipion users. Scipion team stores here most of the workflows used for testing and courses, this workflows are good templates for starting news projects. _Scipion Workflow Repository_ is available at URL: http://workflows.scipion.i2pc.es.
 
 
 ### On this page:
