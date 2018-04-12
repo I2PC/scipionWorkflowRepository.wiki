@@ -12,7 +12,7 @@ Welcome to the _Scipion Workflow Repository_ Help Page. In this page we are goin
 <a name="search"></a>
 ## Search and Download Workflows
 
-You may start the search GUI from Scipion (select **project** from the menu and then **search workflow**) or connect directly to the search URL at http://workflows.scipion.i2pc.es. By default you will see a list with all available workflows. If you choose a category only those workflows assigned to that category will be shown. At the top of the page you are offered two search option: search by workflow name or search by word in workflow description (or keyword section). 
+You may start the search GUI from Scipion (select **project** from the menu and then **search workflow**) or connect directly to the search URL at http://workflows.scipion.i2pc.es. By default you will see a list with all available workflows. If you choose a category only those workflows assigned to that category will be shown. At the top of the page you are offered two search options: search by workflow name or search by keyword in workflow description (or keyword section). 
 
 If you download one workflow a file will be saved in your computer. This file need to by imported in Scipion (select **project** from the menu and then **import workflow**)  
 
