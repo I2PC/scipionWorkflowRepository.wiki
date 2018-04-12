@@ -1,1 +1,1 @@
-Welcome to the scipionWorkflowRepository wiki!
+Welcome to the scipionWorkflowRepository Help Page
