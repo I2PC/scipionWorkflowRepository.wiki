@@ -22,4 +22,4 @@ As in the previous case workflows may be uploaded from Scipion or manually conne
 
 <a name="delete"></a>
 ## Delete Workflows
-It is possible to delete and uploaded workflow if the same browser used for uploaded is available. Just search for the workflow, go to the detail page and a Delete button should be avaialble.
+It is possible to delete and uploaded workflow from the same browser used to upload it. Just search for the workflow, go to the detail page and a Delete button should be available.
