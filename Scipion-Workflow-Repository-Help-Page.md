@@ -18,7 +18,7 @@ If you download one workflow a file will be saved in your computer. This file ne
 
 <a name="upload"></a>
 ## Upload Workflows
-As in the previous case workflows may be uploaded from Scipion or manually connecting to  http://127.0.0.1:8000/workflow_add_manually/. If you want to use Scipion select the protocols (click on them while holding the CTRL-key) and then right click and choose **upload workflow** from the pop up menu. At this point a browser will be opened, fill the form (all fields are compulsory) and press the **create** button. Thanks for share your workflows ;-).
+As in the previous case workflows may be uploaded from Scipion or manually connecting to   http://workflows.scipion.i2pc.es/workflow_add_manually/. If you want to use Scipion select the protocols (click on them while holding the CTRL-key) and then right click and choose **upload workflow** from the pop up menu. At this point a browser will be opened, fill the form (all fields are compulsory) and press the **create** button. Thanks for share your workflows ;-).
 
 <a name="delete"></a>
 ## Delete Workflows
